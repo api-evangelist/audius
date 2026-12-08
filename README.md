@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Audius is a decentralized open-source music streaming platform built on the Open Audio Protocol. It exposes a public REST API for tracks, users, playlists, search, and resolve, plus a JavaScript SDK. The protocol layer is open-source on GitHub.
+Audius is a decentralized, open-source music streaming platform built on the Open Audio Protocol. It provides a public REST API and JavaScript SDK that enable developers to access tracks, users, playlists, search, and resolve functionalities. The platform powers a permissionless music catalog, allowing creators and listeners to build innovative audio experiences while leveraging open-source infrastructure hosted on GitHub.
 
 **Areas:** Music · Streaming · Decentralized · Web3 · Open Source · Blockchain · Audio
 
@@ -72,10 +72,9 @@ Audius is a decentralized open-source music streaming platform built on the Open
 
 Everything profiled for Audius is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/audius/](https://apis.io/providers/audius/)** — or go straight to one of the APIs or properties below.
 
-### APIs (21)
+### APIs (23)
 
 - [Audius REST API](https://apis.io/apis/audius/platform/) — Public REST API for the Audius network. Endpoints cover tracks (metadata, stream, trending), users (profile, followers), playlists, search, and resolve…
-- [Audius Challenges API](https://apis.io/apis/audius/audius-challenges-api/) — Challenge related operations
 - [Audius Cid Data API](https://apis.io/apis/audius/audius-cid-data-api/) — The cid_data API from Audius — 1 operation(s) for cid_data.
 - [Audius Coins API](https://apis.io/apis/audius/audius-coins-api/) — The coins API from Audius — 9 operation(s) for coins.
 - [Audius Comments API](https://apis.io/apis/audius/audius-comments-api/) — Comment related operations
@@ -95,22 +94,56 @@ Everything profiled for Audius is published on APIs.io rather than in this repos
 - [Audius Transactions API](https://apis.io/apis/audius/audius-transactions-api/) — The transactions API from Audius — 2 operation(s) for transactions.
 - [Audius Users API](https://apis.io/apis/audius/audius-users-api/) — User related operations
 - [Audius Wallet API](https://apis.io/apis/audius/audius-wallet-api/) — The wallet API from Audius — 1 operation(s) for wallet.
+- [Audius Challenges API](https://apis.io/apis/audius/audius-challenges-api/) — Challenge related operations
+- [Audius Fan Club API](https://apis.io/apis/audius/audius-fan-club-api/) — The fan_club API from Audius — 2 operation(s) for fan_club.
+- [Audius Tracks API](https://apis.io/apis/audius/audius-tracks-api/) — Track related operations
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/audius/](https://apis.io/graphqls/audius/audius-graphql/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Audius Agentic Access](https://apis.io/agentic-access/audius/audius-agentic-access/)
+
+#### JSON Schema (52)
+
+The data models the API reads and writes.
+
+- [albums_response](https://apis.io/schemas/audius/audius-albums-response/)
+- [best_selling_response](https://apis.io/schemas/audius/audius-best-selling-response/)
+- [cid_data_response](https://apis.io/schemas/audius/audius-cid-data-response/)
+- [claim_rewards_request_body](https://apis.io/schemas/audius/audius-claim-rewards-request-body/)
+- [claim_rewards_response](https://apis.io/schemas/audius/audius-claim-rewards-response/)
+- [claimed_prizes_response](https://apis.io/schemas/audius/audius-claimed-prizes-response/)
+- [coins_volume_leaders_response](https://apis.io/schemas/audius/audius-coins-volume-leaders-response/)
+- [collection_library_response](https://apis.io/schemas/audius/audius-collection-library-response/)
+- [comment_replies_response](https://apis.io/schemas/audius/audius-comment-replies-response/)
+- [create_access_key_response](https://apis.io/schemas/audius/audius-create-access-key-response/)
+- [create_coin_request](https://apis.io/schemas/audius/audius-create-coin-request/)
+- [create_coin_response](https://apis.io/schemas/audius/audius-create-coin-response/)
+- [create_comment_request_body](https://apis.io/schemas/audius/audius-create-comment-request-body/)
+- [create_comment_response](https://apis.io/schemas/audius/audius-create-comment-response/)
+- [create_developer_app_request_body](https://apis.io/schemas/audius/audius-create-developer-app-request-body/)
+- [create_developer_app_response](https://apis.io/schemas/audius/audius-create-developer-app-response/)
+- [create_playlist_request_body](https://apis.io/schemas/audius/audius-create-playlist-request-body/)
+- [create_reward_code_request](https://apis.io/schemas/audius/audius-create-reward-code-request/)
+- [create_reward_code_response](https://apis.io/schemas/audius/audius-create-reward-code-response/)
+- [create_track_request_body](https://apis.io/schemas/audius/audius-create-track-request-body/)
+- [create_user_request_body](https://apis.io/schemas/audius/audius-create-user-request-body/)
+- [dashboard_wallet_users_response](https://apis.io/schemas/audius/audius-dashboard-wallet-users-response/)
+- [deactivate_access_key_request_body](https://apis.io/schemas/audius/audius-deactivate-access-key-request-body/)
+- [events_response](https://apis.io/schemas/audius/audius-events-response/)
+- [following_response](https://apis.io/schemas/audius/audius-following-response/)
+- …and 27 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Audius Context](https://apis.io/jsonld/audius/audius-context/)
 
 #### Collections (21)
 
@@ -137,6 +170,12 @@ Postman and Open Collection request collections.
 - [Audius challenges transactions API](https://apis.io/collections/audius/open-audius-transactions-api/)
 - [Audius challenges users API](https://apis.io/collections/audius/open-audius-users-api/)
 - [Audius challenges wallet API](https://apis.io/collections/audius/open-audius-wallet-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Audius API Rules](https://apis.io/rules/audius/audius-rules/)
 
 #### Security (2)
 
@@ -174,22 +213,28 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://audius.co/)
+- [Documentation](https://docs.audius.co/)
+- [Getting started](https://docs.audius.co/docs/developers/guides/create-audius-app)
+- [Support](https://support.audius.co)
 - [Blog](https://audius.co/blog/)
+- [Terms of service](https://audius.co/legal/terms-of-use)
+- [Privacy policy](https://audius.co/legal/privacy-policy)
+- [Status](https://status.audius.co/)
 
 ## API Evangelist rating
 
-**Kin Score 26.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 52.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Contract quality | 64.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 31.2** — agent-ready
+**Agent readiness 32.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -212,8 +257,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/audius/](https://apis.io/providers/audius/).
 
